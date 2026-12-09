@@ -1,0 +1,17 @@
+---
+layout: default
+lang: pt
+section: home
+title: Início
+permalink: /pt/
+pt_url: /pt/
+en_url: /en/
+description: Futuros Turing (Turing Futures), grupo de pesquisa em inteligência artificial sediado no LNCC e em seu Instituto de IA, em Petrópolis, Brasil.
+seo_title: Futuros Turing | Grupo de pesquisa em IA | LNCC
+---
+{% assign s = site.data.strings[page.lang] %}
+<section class="hero"><div class="wrap hero-content"><img class="hero-art" src="{{ '/assets/logos/ft-banner.svg' | relative_url }}" alt="Futuros Turing" width="600" height="190" fetchpriority="high"><h1>{{ s.tagline }}</h1></div></section>
+<section class="wrap intro"><p class="eyebrow">{{ s.group }} / LNCC</p><div><p>{{ s.intro }}</p><a class="arrow" href="{{ '/pt/pesquisa/' | relative_url }}">{{ s.explore }} <span aria-hidden="true">↗</span></a></div></section>
+<section class="wrap section"><div class="section-head"><h2>{{ s.research }}</h2><span class="section-number">01 — 03</span></div>{% include research.html %}</section>
+<section class="wrap section"><div class="section-head"><h2>{{ s.featured }}</h2><a class="arrow" href="{{ '/pt/publicacoes/' | relative_url }}">{{ s.allpub }} ↗</a></div><p class="muted">{{ s.legacy }}</p>{% include publications.html %}</section>
+<section class="wrap section"><div class="section-head"><h2>{{ s.news }}</h2><a class="arrow" href="{{ '/pt/noticias/' | relative_url }}">{{ s.allnews }} ↗</a></div>{% include news.html %}</section>

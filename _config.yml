@@ -1,0 +1,9 @@
+title: Futuros Turing
+url: https://www.turingfutures.org
+baseurl: ""
+markdown: kramdown
+permalink: /news/:year/:month/:day/:title/
+exclude: [Gemfile, Gemfile.lock, README.md, MANUTENCAO.md, .gitignore, preview]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default, lang: pt}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign s = site.data.strings[page.lang] %}
+{% include seo.html %}
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ s.skip }}</a>
+<header class="site-header"><div class="wrap masthead">
+<a class="brand" href="{{ '/' | relative_url }}{{ page.lang }}/" aria-label="{{ s.name }}"><img src="{{ '/assets/logos/ft-web.png' | relative_url }}" alt="Futuros Turing" width="230" height="107"><span>{{ s.group }} · LNCC</span></a>
+<div class="languages" aria-label="Language / Idioma"><a href="{{ page.pt_url | default: '/pt/' | relative_url }}" lang="pt" {% if page.lang == 'pt' %}aria-current="true"{% endif %}>PT</a><span>/</span><a href="{{ page.en_url | default: '/en/' | relative_url }}" lang="en" {% if page.lang == 'en' %}aria-current="true"{% endif %}>EN</a></div>
+</div><nav class="wrap nav" aria-label="Menu">
+{% for n in site.data.navigation %}{% if page.lang == 'pt' %}{% assign target = n.pt_url %}{% else %}{% assign target = n.en_url %}{% endif %}<a href="{{ target | relative_url }}" {% if n.id == page.section %}aria-current="page"{% endif %}>{{ n[page.lang] }}</a>{% endfor %}
+</nav></header>
+<main id="main">{{ content }}</main>
+<footer class="footer"><div class="wrap footer-grid"><div><strong>{{ s.name }}</strong><p>{{ s.group }} · Petrópolis, RJ, Brasil</p><a href="https://dgp.cnpq.br/dgp/espelhogrupo/6643589455115329">{{ s.directory }}</a><p><a href="https://github.com/turingfutures">GitHub ↗</a></p></div>
+<div><h2>{{ s.hosts }}</h2><div class="logos">{% for i in site.data.institutions %}{% if i.kind == 'host' %}<img src="{{ '/assets/logos/' | relative_url }}{{ i.file }}" alt="{{ i[page.lang] }}" loading="lazy">{% endif %}{% endfor %}</div></div>
+<div><h2>{{ s.infra }}</h2><div class="logos infra">{% for i in site.data.institutions %}{% if i.kind == 'infra' %}<img src="{{ '/assets/logos/' | relative_url }}{{ i.file }}" alt="{{ i[page.lang] }}" loading="lazy">{% endif %}{% endfor %}</div></div></div></footer>
+</body></html>

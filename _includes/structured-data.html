@@ -1,0 +1,43 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ '/#organization' | absolute_url | jsonify }},
+      "name": "Futuros Turing",
+      "alternateName": "Turing Futures",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "logo": {{ '/assets/logos/ft-web.png' | absolute_url | jsonify }},
+      "description": {{ s.intro | jsonify }},
+      "location": {"@type":"Place","name":"Petrópolis, Rio de Janeiro, Brazil"},
+      "parentOrganization": [
+        {"@type":"Organization","name":"Laboratório Nacional de Computação Científica","alternateName":"LNCC","url":"https://www.gov.br/lncc/pt-br"},
+        {"@type":"Organization","name":"Instituto de IA do LNCC"}
+      ],
+      "sameAs": ["https://github.com/turingfutures", "https://dgp.cnpq.br/dgp/espelhogrupo/6643589455115329"],
+      "knowsAbout": [{% for r in site.data.research %}{{ r[page.lang] | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ '/#website' | absolute_url | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": "Futuros Turing",
+      "alternateName": "Turing Futures",
+      "inLanguage": ["pt-BR", "en"],
+      "publisher": {"@id": {{ '/#organization' | absolute_url | jsonify }}}
+    },
+    {
+      "@type": "{% if page.section == 'about' %}AboutPage{% elsif page.section == 'contact' %}ContactPage{% elsif page.section == 'publications' %}CollectionPage{% else %}WebPage{% endif %}",
+      "@id": {{ canonical | append: '#webpage' | jsonify }},
+      "url": {{ canonical | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ description | jsonify }},
+      "inLanguage": "{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}",
+      "isPartOf": {"@id": {{ '/#website' | absolute_url | jsonify }}},
+      "about": {"@id": {{ '/#organization' | absolute_url | jsonify }}}{% if page.section == 'publications' %},
+      "mainEntity": {"@type":"ItemList", "itemListElement": [{% for pub in site.data.publications %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"CreativeWork","name":{{ pub.title | jsonify }},"url":{{ pub.url | jsonify }}{% if pub.url contains 'doi.org/' %},"identifier":{{ pub.url | remove: 'https://doi.org/' | jsonify }}{% endif %}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endif %}
+    }
+  ]
+}
+</script>

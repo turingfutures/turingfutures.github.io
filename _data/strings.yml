@@ -1,0 +1,40 @@
+pt:
+  name: Futuros Turing
+  group: Grupo de pesquisa
+  tagline: Compreender a inteligência artificial. Investigar seus futuros.
+  intro: Investigamos a inteligência artificial em suas dimensões computacional, histórica
+    e conceitual, em diálogo com as transformações da ciência e da sociedade.
+  explore: Conheça nossa pesquisa
+  research: Linhas de pesquisa
+  featured: Publicações selecionadas
+  allpub: Todas as publicações
+  news: Notícias e atividades
+  allnews: Todas as notícias
+  no_news: As atualizações do grupo serão publicadas nesta seção.
+  hosts: Vinculação institucional
+  infra: Ambiente e infraestrutura de pesquisa
+  skip: Ir para o conteúdo
+  contact: Contato
+  directory: Diretório de Grupos de Pesquisa do CNPq
+  read: Saiba mais
+  legacy: Seleção de trabalhos que fundamentam a agenda de pesquisa do grupo.
+en:
+  name: Turing Futures
+  group: Research group
+  tagline: Understanding AI. Exploring its futures.
+  intro: We investigate artificial intelligence in its computational, historical,
+    and conceptual dimensions, in dialogue with transformations in science and society.
+  explore: Explore our research
+  research: Research areas
+  featured: Selected publications
+  allpub: All publications
+  news: News and activities
+  allnews: All news
+  no_news: Updates from the group will be published here.
+  hosts: Institutional affiliation
+  infra: Research environment and infrastructure
+  skip: Skip to content
+  contact: Contact
+  directory: CNPq Directory of Research Groups
+  read: Learn more
+  legacy: Selected works underpinning the research agenda of the group.

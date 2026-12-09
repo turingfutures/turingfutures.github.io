@@ -1,0 +1,12 @@
+---
+layout: default
+lang: en
+section: people
+title: People
+permalink: /en/people/
+pt_url: /pt/pessoas/
+en_url: /en/people/
+description: Researchers at Turing Futures, hosted by LNCC, and links to their academic profiles.
+---
+{% assign s = site.data.strings[page.lang] %}
+<section class="wrap inner"><p class="eyebrow">{{ s.group }} / LNCC</p><h1>People</h1><div class="prose">{% for person in site.data.people %}<article class="person"><h2>{{ person.name }}</h2>{% if page.lang == "pt" %}<p>{{ person.role_pt }} · {{ person.affiliation }}</p><p>{{ person.bio_pt }}</p>{% else %}<p>{{ person.role_en }} · {{ person.affiliation }}</p><p>{{ person.bio_en }}</p>{% endif %}<a href="{{ person.website }}">Personal website ↗</a></article>{% endfor %}<p class="muted">The complete list of group members will be added to this page.</p></div></section>

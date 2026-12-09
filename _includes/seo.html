@@ -1,0 +1,30 @@
+{% assign page_title = page.seo_title | default: page.title | append: ' | ' | append: s.name %}
+{% if page.seo_title %}{% assign page_title = page.seo_title %}{% endif %}
+{% assign description = page.description | default: page.summary | default: page.excerpt | strip_html | normalize_whitespace | truncate: 170 | default: s.intro %}
+{% assign canonical = page.url | absolute_url %}
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="{{ canonical | escape }}">
+{% if page.pt_url and page.en_url %}
+<link rel="alternate" hreflang="pt-BR" href="{{ page.pt_url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ page.en_url | absolute_url }}">
+{% if page.section == 'home' %}<link rel="alternate" hreflang="x-default" href="{{ '/pt/' | absolute_url }}">{% endif %}
+{% endif %}
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/logos/favicon.svg' | relative_url }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:site_name" content="{{ s.name | escape }}">
+<meta property="og:locale" content="{% if page.lang == 'pt' %}pt_BR{% else %}en_US{% endif %}">
+{% if page.pt_url and page.en_url %}<meta property="og:locale:alternate" content="{% if page.lang == 'pt' %}en_US{% else %}pt_BR{% endif %}">{% endif %}
+<meta property="og:image" content="{{ '/assets/logos/ft-social.png' | absolute_url }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Futuros Turing — {{ s.group | escape }} · LNCC">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page_title | escape }}">
+<meta name="twitter:description" content="{{ description | escape }}">
+<meta name="twitter:image" content="{{ '/assets/logos/ft-social.png' | absolute_url }}">
+<meta name="twitter:image:alt" content="Futuros Turing — {{ s.group | escape }} · LNCC">
+{% include structured-data.html %}

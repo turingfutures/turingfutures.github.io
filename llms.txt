@@ -1,0 +1,21 @@
+---
+layout: none
+sitemap: false
+---
+# Futuros Turing / Turing Futures
+
+> Grupo de pesquisa em inteligência artificial sediado no LNCC e em seu Instituto de IA, em Petrópolis, Brasil. / AI research group hosted by LNCC and its Institute for AI in Petrópolis, Brazil.
+
+## Português
+{% for n in site.data.navigation %}- [{{ n.pt }}]({{ n.pt_url | absolute_url }})
+{% endfor %}
+## English
+{% for n in site.data.navigation %}- [{{ n.en }}]({{ n.en_url | absolute_url }})
+{% endfor %}
+## Research areas / Linhas de pesquisa
+{% for r in site.data.research %}- [{{ r.pt }}]({{ r.pt_url | absolute_url }}) — [{{ r.en }}]({{ r.en_url | absolute_url }})
+{% endfor %}
+## Institutional identifiers
+- [GitHub organization](https://github.com/turingfutures)
+- [CNPq Directory of Research Groups](https://dgp.cnpq.br/dgp/espelhogrupo/6643589455115329)
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }})

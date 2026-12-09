@@ -1,0 +1,36 @@
+- title: 'Passed the Turing Test: Living in Turing Futures'
+  venue: Intelligent Computing
+  url: https://doi.org/10.34133/icomputing.0102
+  authors: Bernardo Gonçalves
+  featured: true
+  research:
+  - ai-history
+- title: Turing’s Test, a Beautiful Thought Experiment
+  venue: IEEE Annals of the History of Computing
+  url: https://doi.org/10.1109/MAHC.2024.3432278
+  authors: Bernardo Gonçalves
+  featured: true
+  research:
+  - ai-history
+- title: The Turing Test Argument
+  venue: Routledge
+  url: https://doi.org/10.4324/9781003300267
+  authors: Bernardo Gonçalves
+  featured: true
+  research:
+  - ai-history
+- title: What was the Turing test actually about?
+  venue: Nature
+  url: https://doi.org/10.1038/d41586-023-04058-3
+  authors: Bernardo Gonçalves
+  featured: false
+  research:
+  - ai-history
+- title: 'Lady Lovelace’s Objection: The Turing–Hartree Disputes over the Meaning
+    of Digital Computers, 1946–1951'
+  venue: IEEE Annals of the History of Computing
+  url: https://doi.org/10.1109/MAHC.2023.3326607
+  authors: Bernardo Gonçalves
+  featured: false
+  research:
+  - ai-history

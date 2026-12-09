@@ -1,0 +1,20 @@
+- name: LNCC
+  file: lncc-web.png
+  kind: host
+  pt: Laboratório Nacional de Computação Científica
+  en: National Laboratory for Scientific Computing
+- name: Instituto de IA do LNCC
+  file: logo-iia-web.png
+  kind: host
+  pt: Instituto de IA do LNCC
+  en: LNCC Institute for AI
+- name: DEXL
+  file: dexl-web.png
+  kind: infra
+  pt: Data Extreme Lab
+  en: Data Extreme Lab
+- name: SDumont
+  file: sdumont-web.png
+  kind: infra
+  pt: Supercomputador Santos Dumont
+  en: Santos Dumont Supercomputer

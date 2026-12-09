@@ -1,0 +1,12 @@
+---
+layout: default
+lang: pt
+section: about
+title: Sobre
+permalink: /pt/sobre/
+pt_url: /pt/sobre/
+en_url: /en/about/
+description: Conheça o grupo de pesquisa Futuros Turing, sua vinculação ao LNCC e ao Instituto de IA e suas três linhas de pesquisa.
+---
+{% assign s = site.data.strings[page.lang] %}
+<section class="wrap inner"><p class="eyebrow">{{ s.group }} / LNCC</p><h1>Sobre o grupo</h1><div class="prose"><p>O Futuros Turing é um grupo de pesquisa sediado no Laboratório Nacional de Computação Científica (LNCC) e em seu Instituto de IA, em Petrópolis, Brasil.</p><p>Sua agenda aproxima a investigação de sistemas de IA de questões históricas e conceituais sobre a computação e a inteligência. O grupo se organiza em três linhas de pesquisa.</p><p><a href="https://dgp.cnpq.br/dgp/espelhogrupo/6643589455115329">{{ s.directory }} ↗</a></p></div></section><section class="wrap section"><h2>{{ s.research }}</h2>{% include research.html %}</section>

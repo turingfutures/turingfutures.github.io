@@ -1,0 +1,1 @@
+<div class="publication-list">{% for pub in site.data.publications %}{% if page.section != 'home' or pub.featured %}<article class="publication"><p class="eyebrow">{{ pub.venue }}</p><h3><a href="{{ pub.url }}">{{ pub.title }} <span aria-hidden="true">↗</span></a></h3><p>{{ pub.authors }}</p></article>{% endif %}{% endfor %}</div>
