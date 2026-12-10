@@ -1,0 +1,23 @@
+{% if page.lang == 'pt' %}
+  {% assign hero_wordmark = '/assets/logos/ft-web-ivory.png' %}
+{% else %}
+  {% assign hero_wordmark = '/assets/logos/tf-web-ivory.png' %}
+{% endif %}
+<section class="hero"><div class="wrap hero-content">
+  <div class="dialogue-hero">
+    <figure class="terminal-transcript" lang="{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}">
+      <blockquote cite="https://doi.org/10.1093/mind/LIX.236.433">
+      {% if page.lang == 'pt' %}
+        <p><span class="speaker">Interrogador:</span><br>E que tal “um dia de inverno”?<br>A métrica estaria correta.</p>
+        <p><span class="speaker">Testemunha:</span><br>Sim, mas ninguém quer ser comparado a um dia de inverno.</p>
+      {% else %}
+        <p><span class="speaker">Interrogator:</span><br>How about “a winter’s day,”<br>That would scan all right.</p>
+        <p><span class="speaker">Witness:</span><br>Yes, but nobody wants to be compared to a winter’s day.</p>
+      {% endif %}
+      </blockquote>
+      <figcaption><a href="https://doi.org/10.1093/mind/LIX.236.433">A. M. Turing · <cite>Mind</cite> · 1950</a>{% if page.lang == 'pt' %} (trad.){% endif %}</figcaption>
+    </figure>
+    <img class="dialogue-wordmark" src="{{ hero_wordmark | relative_url }}" alt="{{ s.name | escape }}" fetchpriority="high">
+  </div>
+  <h1>{{ s.tagline }}</h1>
+</div></section>
