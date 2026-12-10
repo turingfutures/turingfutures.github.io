@@ -23,11 +23,11 @@
   en: Publications
   pt_url: /pt/publicacoes/
   en_url: /en/publications/
-- id: education
-  pt: Educação e divulgação
+- id: outreach
+  pt: Divulgação científica
   en: Education & outreach
-  pt_url: /pt/educacao/
-  en_url: /en/education/
+  pt_url: /pt/divulgacao/
+  en_url: /en/outreach/
 - id: news
   pt: Notícias
   en: News
