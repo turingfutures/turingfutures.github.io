@@ -10,9 +10,9 @@
     of artificial intelligence systems.
 - id: ai-history
   number: '02'
-  pt: Educação e História da IA
+  pt: Ensino e História da IA
   en: AI Education and History
-  pt_url: /pt/pesquisa/educacao-historia-ia/
+  pt_url: /pt/pesquisa/ensino-historia-ia/
   en_url: /en/research/ai-education-history/
   pt_description: A história, os fundamentos conceituais e o ensino da inteligência
     artificial.
@@ -20,9 +20,9 @@
     intelligence.
 - id: brazil-history
   number: '03'
-  pt: História da Computação no Brasil
-  en: History of Computing in Brazil
-  pt_url: /pt/pesquisa/historia-computacao-brasil/
-  en_url: /en/research/history-computing-brazil/
+  pt: História do LNCC e da Computação no Brasil
+  en: History of LNCC and Computing in Brazil
+  pt_url: /pt/pesquisa/historia-lncc-computacao-brasil/
+  en_url: /en/research/history-lncc-computing-brazil/
   pt_description: Trajetórias da ciência e da tecnologia da computação no Brasil.
   en_description: The development of computing science and technology in Brazil.
