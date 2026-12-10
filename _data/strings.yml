@@ -2,8 +2,7 @@ pt:
   name: Futuros Turing
   group: Grupo de pesquisa
   tagline: Compreender a inteligência artificial. Investigar seus futuros.
-  intro: Investigamos a inteligência artificial em suas dimensões computacional, histórica
-    e conceitual, em diálogo com as transformações da ciência e da sociedade.
+  intro: Investigamos a inteligência artificial em suas dimensões matemática e computacional, conceitual e histórica, econômica e social, em diálogo com as transformações da ciência e da sociedade.
   explore: Conheça nossa pesquisa
   research: Linhas de pesquisa
   featured: Publicações selecionadas
@@ -22,8 +21,8 @@ en:
   name: Turing Futures
   group: Research group
   tagline: Understanding AI. Exploring its futures.
-  intro: We investigate artificial intelligence in its computational, historical,
-    and conceptual dimensions, in dialogue with transformations in science and society.
+  intro: We investigate artificial intelligence in its mathematical and computational, conceptual and historical,
+    and socioeconomic dimensions, in dialogue with transformations in science and society.
   explore: Explore our research
   research: Research areas
   featured: Selected publications
