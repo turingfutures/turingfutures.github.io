@@ -5,11 +5,13 @@
 {% assign s = site.data.strings[page.lang] %}
 {% include seo.html %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/identity-v03.css' | relative_url }}">
 </head>
 <body>
 <a class="skip" href="#main">{{ s.skip }}</a>
 <header class="site-header"><div class="wrap masthead">
-<a class="brand" href="{{ '/' | relative_url }}{{ page.lang }}/" aria-label="{{ s.name }}"><img src="{{ '/assets/logos/ft-web.png' | relative_url }}" alt="Futuros Turing" width="230" height="107"><span>{{ s.group }} · LNCC</span></a>
+{% if page.lang == 'pt' %}{% assign brand_logo = '/assets/logos/ft-web.png' %}{% else %}{% assign brand_logo = '/assets/logos/tf-web.png' %}{% endif %}
+<a class="brand" href="{{ '/' | relative_url }}{{ page.lang }}/" aria-label="{{ s.name }}"><img src="{{ brand_logo | relative_url }}" alt="{{ s.name | escape }}"><span>{{ s.group }} · LNCC</span></a>
 <div class="languages" aria-label="Language / Idioma"><a href="{{ page.pt_url | default: '/pt/' | relative_url }}" lang="pt" {% if page.lang == 'pt' %}aria-current="true"{% endif %}>PT</a><span>/</span><a href="{{ page.en_url | default: '/en/' | relative_url }}" lang="en" {% if page.lang == 'en' %}aria-current="true"{% endif %}>EN</a></div>
 </div><nav class="wrap nav" aria-label="Menu">
 {% for n in site.data.navigation %}{% if page.lang == 'pt' %}{% assign target = n.pt_url %}{% else %}{% assign target = n.en_url %}{% endif %}<a href="{{ target | relative_url }}" {% if n.id == page.section %}aria-current="page"{% endif %}>{{ n[page.lang] }}</a>{% endfor %}
