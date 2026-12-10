@@ -4,9 +4,17 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-{% for p in site.pages %}{% if p.pt_url and p.en_url and p.sitemap != false %}
+{% for p in site.pages %}
+{% if p.sitemap != false %}
+{% if p.pt_url and p.en_url %}
   <url><loc>{{ p.url | absolute_url | xml_escape }}</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="{{ p.pt_url | absolute_url | xml_escape }}"/><xhtml:link rel="alternate" hreflang="en" href="{{ p.en_url | absolute_url | xml_escape }}"/>{% if p.section == 'home' %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ '/pt/' | absolute_url }}"/>{% endif %}</url>
-{% endif %}{% endfor %}
+{% elsif p.sitemap == true %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+  </url>
+{% endif %}
+{% endif %}
+{% endfor %}  
 {% for post in site.posts %}{% unless post.sitemap == false %}
   <url><loc>{{ post.url | absolute_url | xml_escape }}</loc>{% if post.pt_url and post.en_url %}<xhtml:link rel="alternate" hreflang="pt-BR" href="{{ post.pt_url | absolute_url | xml_escape }}"/><xhtml:link rel="alternate" hreflang="en" href="{{ post.en_url | absolute_url | xml_escape }}"/>{% endif %}</url>
 {% endunless %}{% endfor %}
