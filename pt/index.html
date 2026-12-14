@@ -12,6 +12,9 @@ seo_title: Futuros Turing | Grupo de pesquisa em IA | LNCC
 {% assign s = site.data.strings[page.lang] %}
 {% include hero.html %}
 <section class="wrap intro"><p class="eyebrow">{{ s.group }} / LNCC</p><div><p>{{ s.intro }}</p><a class="arrow" href="{{ '/pt/pesquisa/' | relative_url }}">{{ s.explore }} <span aria-hidden="true">↗</span></a></div></section>
-<section class="wrap section"><div class="section-head"><h2>{{ s.research }}</h2><span class="section-number">01 — 04</span></div>{% include research.html %}</section>
+<section class="wrap section"><div class="section-head"><h2>{{ s.research }}</h2><span class="section-number">
+  {{ site.data.research.first.number }} —
+  {{ site.data.research.last.number }}
+</span></div>{% include research.html %}</section>
 <section class="wrap section"><div class="section-head"><h2>{{ s.featured }}</h2><a class="arrow" href="{{ '/pt/publicacoes/' | relative_url }}">{{ s.allpub }} ↗</a></div><p class="muted">{{ s.legacy }}</p>{% include publications.html %}</section>
 <section class="wrap section"><div class="section-head"><h2>{{ s.news }}</h2><a class="arrow" href="{{ '/pt/noticias/' | relative_url }}">{{ s.allnews }} ↗</a></div>{% include news.html %}</section>
