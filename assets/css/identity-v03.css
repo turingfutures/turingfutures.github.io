@@ -17,3 +17,44 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* v0.4 — Research area vertical spacing */
+
+/* Space after the return link */
+.theme-banner + .inner > .prose {
+  margin-top: 24px;
+}
+
+/* Section headings */
+.theme-banner + .inner .prose h2 {
+  margin-top: 1.6em;
+  margin-bottom: 0.55em;
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+}
+
+/* First section heading */
+.theme-banner + .inner .prose h2:first-child {
+  margin-top: 0;
+}
+
+/* Subsection headings */
+.theme-banner + .inner .prose h3 {
+  margin-top: 1.4em;
+  margin-bottom: 0.5em;
+}
+
+/* Paragraph spacing */
+.theme-banner + .inner .prose p {
+  margin-bottom: 1em;
+}
+
+/* Lists */
+.theme-banner + .inner .prose ul {
+  margin-top: 0;
+  margin-bottom: 1.2em;
+  padding-left: 1.4em;
+}
+
+/* Space between list entries */
+.theme-banner + .inner .prose li + li {
+  margin-top: 0.65em;
+}
