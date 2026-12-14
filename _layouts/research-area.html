@@ -1,0 +1,86 @@
+
+---
+layout: default
+---
+
+{% assign area = site.data.research | where: "id", page.research_id | first %}
+{% assign s = site.data.strings[page.lang] %}
+{% assign desc_key = page.lang | append: '_description' %}
+
+{% if page.lang == 'pt' %}
+  {% assign research_url = '/pt/pesquisa/' %}
+  {% assign publications_heading = 'Publicações associadas' %}
+  {% assign people_heading = 'Pesquisadores associados' %}
+{% else %}
+  {% assign research_url = '/en/research/' %}
+  {% assign publications_heading = 'Related publications' %}
+  {% assign people_heading = 'Associated researchers' %}
+{% endif %}
+
+<section class="theme-banner">
+  <div class="wrap theme-grid">
+    <div>
+      <p class="eyebrow">{{ area.number }} / {{ s.research }}</p>
+      <h1>{{ area[page.lang] | escape }}</h1>
+      <p>{{ area[desc_key] | escape }}</p>
+    </div>
+    <img src="{{ '/assets/logos/ft-circuit.svg' | relative_url }}"
+         alt="" width="300" height="190">
+  </div>
+</section>
+
+<section class="wrap inner">
+
+  <a class="arrow" href="{{ research_url | relative_url }}">
+    ← {{ s.research }}
+  </a>
+
+  <div class="prose">
+
+    {{ content }}
+
+    {% assign people = site.data.people
+       | where_exp: "person", "person.research contains page.research_id" %}
+
+    {% if people.size > 0 %}
+      <h2>{{ people_heading }}</h2>
+
+      <ul>
+        {% for person in people %}
+          <li>
+            {% if person.website %}
+              <a href="{{ person.website | escape }}">
+                {{ person.name | escape }}
+              </a>
+            {% else %}
+              {{ person.name | escape }}
+            {% endif %}
+            {% if person.affiliation %}
+              — {{ person.affiliation | escape }}
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% assign publications = site.data.publications
+       | where_exp: "pub", "pub.research contains page.research_id" %}
+
+    {% if publications.size > 0 %}
+      <h2>{{ publications_heading }}</h2>
+
+      <ul>
+        {% for pub in publications %}
+          <li>
+            {{ pub.authors | escape }}.
+            <a href="{{ pub.url | escape }}">
+              {{ pub.title | escape }}
+            </a>.
+            <em>{{ pub.venue | escape }}</em>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+  </div>
+</section>
