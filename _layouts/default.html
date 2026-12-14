@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {% assign s = site.data.strings[page.lang] %}
+
+{% assign resolved_title = page.title %}
+{% assign resolved_description = page.description %}
+{% assign resolved_pt_url = page.pt_url %}
+{% assign resolved_en_url = page.en_url %}
+
+{% if page.research_id %}
+  {% assign current_area = site.data.research
+     | where: "id", page.research_id | first %}
+
+  {% if current_area %}
+    {% assign desc_key = page.lang | append: '_description' %}
+    {% assign resolved_title = current_area[page.lang] %}
+    {% assign resolved_description = current_area[desc_key] %}
+    {% assign resolved_pt_url = current_area.pt_url %}
+    {% assign resolved_en_url = current_area.en_url %}
+  {% endif %}
+{% endif %}
+
+  
 {% include seo.html %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/identity-v03.css' | relative_url }}">
@@ -12,7 +32,7 @@
 <header class="site-header"><div class="wrap masthead">
 {% if page.lang == 'pt' %}{% assign brand_logo = '/assets/logos/ft-web.png' %}{% else %}{% assign brand_logo = '/assets/logos/tf-web.png' %}{% endif %}
 <a class="brand" href="{{ '/' | relative_url }}{{ page.lang }}/" aria-label="{{ s.name }}"><img src="{{ brand_logo | relative_url }}" alt="{{ s.name | escape }}"><span>{{ s.group }} · LNCC</span></a>
-<div class="languages" aria-label="Language / Idioma"><a href="{{ page.pt_url | default: '/pt/' | relative_url }}" lang="pt" {% if page.lang == 'pt' %}aria-current="true"{% endif %}>PT</a><span>/</span><a href="{{ page.en_url | default: '/en/' | relative_url }}" lang="en" {% if page.lang == 'en' %}aria-current="true"{% endif %}>EN</a></div>
+<div class="languages" aria-label="Language / Idioma"><a href="{{ resolved_pt_url | default: '/pt/' | relative_url }}" lang="pt" {% if page.lang == 'pt' %}aria-current="true"{% endif %}>PT</a><span>/</span><a href="{{ resolved_en_url | default: '/en/' | relative_url }}" lang="en" {% if page.lang == 'en' %}aria-current="true"{% endif %}>EN</a></div>
 </div><nav class="wrap nav" aria-label="Menu">
 {% for n in site.data.navigation %}{% if page.lang == 'pt' %}{% assign target = n.pt_url %}{% else %}{% assign target = n.en_url %}{% endif %}<a href="{{ target | relative_url }}" {% if n.id == page.section %}aria-current="page"{% endif %}>{{ n[page.lang] }}</a>{% endfor %}
 </nav></header>
