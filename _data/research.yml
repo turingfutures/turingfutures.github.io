@@ -8,8 +8,20 @@
     de inteligência artificial.
   en_description: Foundations and methods for investigating the capabilities and limits
     of artificial intelligence systems.
-- id: ai-history
+- id: ai-automation-society
   number: '02'
+  pt: Inteligência Artificial, Economia e Sociedade
+  en: Artificial Intelligence, Economics and Society
+  pt_url: /pt/pesquisa/ia-economia-sociedade/
+  en_url: /en/research/ai-economics-society/
+  pt_description: >-
+    Investigação das relações entre inteligência artificial,
+    automação e produção, trabalho e transformação da sociedade.
+  en_description: >-
+    Investigating the relationships between artificial
+    intelligence, automation and production, labor, and social transformation.
+- id: ai-history
+  number: '03'
   pt: Ensino e História da IA
   en: AI Education and History
   pt_url: /pt/pesquisa/ensino-historia-ia/
@@ -19,7 +31,7 @@
   en_description: The history, conceptual foundations, and teaching of artificial
     intelligence.
 - id: brazil-history
-  number: '03'
+  number: '04'
   pt: História do LNCC e da Computação no Brasil
   en: History of LNCC and Computing in Brazil
   pt_url: /pt/pesquisa/historia-lncc-computacao-brasil/
