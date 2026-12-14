@@ -3,7 +3,7 @@
 layout: research-area
 lang: pt
 section: research
-research_id: ai-education-society
+research_id: ai-education-history
 permalink: /pt/pesquisa/ensino-historia-ia/
 ---
 
