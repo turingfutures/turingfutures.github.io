@@ -3,7 +3,7 @@
 layout: research-area
 lang: en
 section: research
-research_id: history-lncc-computing-brazil
+research_id: brazil-history
 permalink: /en/research/history-lncc-computing-brazil/
 ---
 
