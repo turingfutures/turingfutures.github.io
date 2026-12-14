@@ -12,3 +12,8 @@
 .hero img.dialogue-wordmark{width:100%;max-height:none;object-fit:contain;height:auto}
 .hero .dialogue-hero+h1{margin-top:12px}
 @media(max-width:720px){.dialogue-hero{grid-template-columns:1fr;gap:42px;padding:12px 0 20px}.dialogue-wordmark{order:-1;max-width:340px;margin:0 auto}.terminal-transcript{margin-right:25px;padding:22px}.terminal-transcript figcaption{font-size:.73em}.hero .dialogue-hero+h1{margin-top:10px}}
+@media (min-width: 801px) {
+  .research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
