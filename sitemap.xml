@@ -5,8 +5,8 @@ sitemap: false
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {% for p in site.pages %}
-  {% assign pt_link = pt_link %}
-  {% assign en_link = en_link %}
+  {% assign pt_link = p.pt_url %}
+  {% assign en_link = p.en_url %}
   
   {% if p.research_id %}
     {% assign area = site.data.research
