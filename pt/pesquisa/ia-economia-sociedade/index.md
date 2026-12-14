@@ -1,4 +1,3 @@
-
 ---
 layout: research-area
 lang: pt
