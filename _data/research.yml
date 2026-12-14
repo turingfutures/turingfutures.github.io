@@ -15,10 +15,10 @@
   pt_url: /pt/pesquisa/ia-economia-sociedade/
   en_url: /en/research/ai-economics-society/
   pt_description: >-
-    Investigação das relações entre inteligência artificial,
+    Relações entre inteligência artificial,
     automação e produção, trabalho e transformação da sociedade.
   en_description: >-
-    Investigating the relationships between artificial
+    Relationships between artificial
     intelligence, automation and production, labor, and social transformation.
 - id: ai-history
   number: '03'
@@ -36,5 +36,5 @@
   en: History of LNCC and Computing in Brazil
   pt_url: /pt/pesquisa/historia-lncc-computacao-brasil/
   en_url: /en/research/history-lncc-computing-brazil/
-  pt_description: Trajetórias da ciência e da tecnologia da computação no Brasil.
-  en_description: The development of computing science and technology in Brazil.
+  pt_description: História da computação no Brasil a partir da trajetória do LNCC e de suas conexões científicas, tecnológicas, econômicas e institucionais.
+  en_description: The history of computing in Brazil through the historical development of LNCC and its scientific, technological, economic, and institutional connections.
