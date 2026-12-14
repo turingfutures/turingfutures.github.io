@@ -26,9 +26,9 @@
 
 /* Section headings */
 .theme-banner + .inner .prose h2 {
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
   margin-top: 1.6em;
   margin-bottom: 0.55em;
-  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
 }
 
 /* First section heading */
