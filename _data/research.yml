@@ -22,13 +22,13 @@
     intelligence, automation and production, labor, and social transformation.
 - id: ai-history
   number: '03'
-  pt: Ensino e História da IA
-  en: AI Education and History
+  pt: Ensino, História, e Comunicação Pública da IA
+  en: AI Education, History, and Public Communication
   pt_url: /pt/pesquisa/ensino-historia-ia/
   en_url: /en/research/ai-education-history/
-  pt_description: A história, os fundamentos conceituais e o ensino da inteligência
+  pt_description: A história, os fundamentos conceituais, o ensino e a comunicação pública da inteligência
     artificial.
-  en_description: The history, conceptual foundations, and teaching of artificial
+  en_description: The history, conceptual foundations, teaching and public communication of artificial
     intelligence.
 - id: brazil-history
   number: '04'
