@@ -5,9 +5,21 @@ sitemap: false
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {% for p in site.pages %}
+  {% assign pt_link = pt_link %}
+  {% assign en_link = en_link %}
+  
+  {% if p.research_id %}
+    {% assign area = site.data.research
+       | where: "id", p.research_id | first %}
+  
+    {% if area %}
+      {% assign pt_link = area.pt_url %}
+      {% assign en_link = area.en_url %}
+    {% endif %}
+  {% endif %}
 {% if p.sitemap != false %}
-{% if p.pt_url and p.en_url %}
-  <url><loc>{{ p.url | absolute_url | xml_escape }}</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="{{ p.pt_url | absolute_url | xml_escape }}"/><xhtml:link rel="alternate" hreflang="en" href="{{ p.en_url | absolute_url | xml_escape }}"/>{% if p.section == 'home' %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ '/pt/' | absolute_url }}"/>{% endif %}</url>
+{% if pt_link and en_link %}
+  <url><loc>{{ p.url | absolute_url | xml_escape }}</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="{{ pt_link | absolute_url | xml_escape }}"/><xhtml:link rel="alternate" hreflang="en" href="{{ en_link | absolute_url | xml_escape }}"/>{% if p.section == 'home' %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ '/pt/' | absolute_url }}"/>{% endif %}</url>
 {% elsif p.sitemap == true %}
   <url>
     <loc>{{ p.url | absolute_url | xml_escape }}</loc>
