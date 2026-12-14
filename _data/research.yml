@@ -8,7 +8,7 @@
     de inteligência artificial.
   en_description: Foundations and methods for investigating the capabilities and limits
     of artificial intelligence systems.
-- id: ai-automation-society
+- id: ai-economics-society
   number: '02'
   pt: IA, Economia e Sociedade
   en: AI, Economics and Society
@@ -20,7 +20,7 @@
   en_description: >-
     Relationships between artificial
     intelligence, automation and production, labor, and social transformation.
-- id: ai-history
+- id: ai-education-history
   number: '03'
   pt: Ensino, História, e Comunicação Pública da IA
   en: AI Education, History, and Public Communication
