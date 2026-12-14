@@ -3,12 +3,20 @@
   role_en: Founder of the research group
   affiliation: LNCC
   website: https://bgoncalves.github.io/
-  bio_pt: Pesquisador no LNCC. Investiga
-    os fundamentos e a história da inteligência artificial.
-  bio_en: Staff Research Scientist at LNCC. His research addresses the foundations
-    and history of artificial intelligence.
+  bio_pt: Pesquisador doutor e docente no LNCC. 
+  bio_en: Staff research scientist and professor at LNCC. 
   research:
     - turing-tests
     - ai-economics-society
     - ai-education-history
     - brazil-history
+- name: Fabio Porto
+  role_pt: Coordenador do Instituto de IA do LNCC, e vice-coordenador deste grupo de pesquisa 
+  role_en: Coordinator of the LNCC Institute for AI and Deputy Coordinator of this research group.
+  affiliation: LNCC
+  website: https://dexl.lncc.br/team/fabio-porto
+  bio_pt: Pesquisador doutor e docente no LNCC. 
+  bio_en: Staff research scientist and professor at LNCC. 
+  research:
+    - turing-tests
+    - ai-education-history    
