@@ -40,4 +40,22 @@
 <footer class="footer"><div class="wrap footer-grid"><div><strong>{{ s.name }}</strong><p>{{ s.group }} · Petrópolis, RJ, Brasil</p><a href="https://dgp.cnpq.br/dgp/espelhogrupo/6643589455115329">{{ s.directory }}</a><p><a href="https://github.com/turingfutures">GitHub ↗</a></p></div>
 <div><h2>{{ s.hosts }}</h2><div class="logos">{% for i in site.data.institutions %}{% if i.kind == 'host' %}<img src="{{ '/assets/logos/' | relative_url }}{{ i.file }}" alt="{{ i[page.lang] }}" loading="lazy">{% endif %}{% endfor %}</div></div>
 <div><h2>{{ s.infra }}</h2><div class="logos infra">{% for i in site.data.institutions %}{% if i.kind == 'infra' %}<img src="{{ '/assets/logos/' | relative_url }}{{ i.file }}" alt="{{ i[page.lang] }}" loading="lazy">{% endif %}{% endfor %}</div></div></div></footer>
+
+<script>
+  <!--making all external links to open in a new tab-->
+  document.querySelectorAll('a[href]').forEach(function(link) {
+    const url = new URL(link.href, window.location.href);
+
+    if (
+      (url.protocol === 'http:' || url.protocol === 'https:') &&
+      url.hostname !== window.location.hostname &&
+      url.hostname !== 'turingfutures.org' &&
+      url.hostname !== 'www.turingfutures.org' &&
+      url.hostname !== 'turingfutures.github.io'
+    ) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    }
+  });
+</script>
 </body></html>
