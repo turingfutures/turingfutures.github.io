@@ -4,6 +4,13 @@ layout: default
 ---
 
 {% assign area = site.data.research | where: "id", page.research_id | first %}
+{% unless area %}
+  <div class="wrap inner" style="color: #a00000;">
+    <strong>Configuration error:</strong>
+    Research area "{{ page.research_id | escape }}"
+    not found in _data/research.yml.
+  </div>
+{% endunless %}
 {% assign s = site.data.strings[page.lang] %}
 {% assign desc_key = page.lang | append: '_description' %}
 
