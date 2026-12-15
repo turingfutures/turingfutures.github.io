@@ -55,11 +55,18 @@
   featured: false
   research:
   - turing-tests
-  - title: 'Irony with a Point: Alan Turing and His Intelligent Machine Utopia"
+  - title: 'Irony with a Point: Alan Turing and His Intelligent Machine Utopia'
   venue: Philosophyy & Technology
   url: https://doi.org/10.1007/s13347-023-00650-7
   authors: Bernardo Gonçalves
   featured: true
+  research:
+  - ai-education-history
+  - title: 'Galilean Resonances: The Role of Experiment in Turing’s Construction of Machine Intelligence'
+  venue: Annals of Science
+  url: https://doi.org/10.1080/00033790.2023.2234912
+  authors: Bernardo Gonçalves
+  featured: false
   research:
   - ai-education-history
 
