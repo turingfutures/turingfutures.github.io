@@ -34,3 +34,10 @@
   featured: false
   research:
   - ai-education-history
+- title: 'O Ensino de Inteligência Artificial: Potencialidades e Limitações de Diferentes Abordagens'
+  venue: SciELO Preprints
+  url: https://doi.org/10.1590/scielopreprints.18118
+  authors: Bernardo Gonçalves, Fabio G. Cozman
+  featured: false
+  research:
+  - ai-education-history
