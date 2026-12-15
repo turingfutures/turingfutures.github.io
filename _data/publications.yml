@@ -41,3 +41,27 @@
   featured: false
   research:
   - ai-education-history
+- title: 'The Turing Test is a Thought Experiment'
+  venue: Minds and Machines
+  url: https://doi.org/10.1007/s11023-022-09616-8
+  authors: Bernardo Gonçalves
+  featured: true
+  research:
+  - turing-tests
+- title: 'Can Machines Think? The Controversy that Led to the Turing Test'
+  venue: AI & Society
+  url: https://doi.org/10.1007/s00146-021-01318-6
+  authors: Bernardo Gonçalves
+  featured: false
+  research:
+  - turing-tests
+  - title: 'Irony with a Point: Alan Turing and His Intelligent Machine Utopia"
+  venue: Philosophyy & Technology
+  url: https://doi.org/10.1007/s13347-023-00650-7
+  authors: Bernardo Gonçalves
+  featured: true
+  research:
+  - ai-education-history
+
+  
+  
