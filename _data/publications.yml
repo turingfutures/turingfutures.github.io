@@ -5,6 +5,13 @@
   featured: true
   research:
   - turing-tests
+- title: 'O Ensino de Inteligência Artificial: Potencialidades e Limitações de Diferentes Abordagens'
+  venue: SciELO Preprints
+  url: https://doi.org/10.1590/scielopreprints.18118
+  authors: Bernardo Gonçalves, Fabio G. Cozman
+  featured: false
+  research:
+  - ai-education-history
 - title: Turing’s Test, a Beautiful Thought Experiment
   venue: IEEE Annals of the History of Computing
   url: https://doi.org/10.1109/MAHC.2024.3432278
@@ -31,13 +38,6 @@
   venue: IEEE Annals of the History of Computing
   url: https://doi.org/10.1109/MAHC.2023.3326607
   authors: Bernardo Gonçalves
-  featured: false
-  research:
-  - ai-education-history
-- title: 'O Ensino de Inteligência Artificial: Potencialidades e Limitações de Diferentes Abordagens'
-  venue: SciELO Preprints
-  url: https://doi.org/10.1590/scielopreprints.18118
-  authors: Bernardo Gonçalves, Fabio G. Cozman
   featured: false
   research:
   - ai-education-history
